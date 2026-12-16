@@ -1,0 +1,601 @@
+order_id,order_date,product_category,customer_segment,quantity,unit_price,unit_cost,discount_pct,shipping_cost
+O0001,6/13/2026,Safety,Small Business,24,45,25,10,9.9
+O0002,2/5/2026,Safety,Enterprise,24,45,25,20,6.74
+O0003,4/19/2026,Safety,Small Business,3,45,25,5,9.65
+O0004,6/4/2026,Safety,Enterprise,7,45,25,20,13.39
+O0005,4/25/2026,Fasteners,Midmarket,26,12,8,0,20.18
+O0006,2/10/2026,Cleaning,Midmarket,9,28,19,20,21.31
+O0007,3/28/2026,Safety,Small Business,13,45,25,0,12.18
+O0008,3/30/2026,Fasteners,Midmarket,26,12,8,0,19.59
+O0009,5/18/2026,Safety,Midmarket,3,45,25,20,10.86
+O0010,6/10/2026,Fasteners,Midmarket,19,12,8,5,19.09
+O0011,1/12/2026,Tools,Midmarket,3,85,53,5,22.33
+O0012,4/8/2026,Electrical,Midmarket,21,65,44,10,8.25
+O0013,4/1/2026,Tools,Enterprise,9,85,53,0,17.18
+O0014,2/13/2026,Fasteners,Enterprise,8,12,8,5,14.25
+O0015,3/11/2026,Fasteners,Small Business,22,12,8,10,21.86
+O0016,1/15/2026,Tools,Small Business,26,85,53,10,13.02
+O0017,1/17/2026,Tools,Enterprise,29,85,53,10,9.25
+O0018,5/8/2026,Cleaning,Enterprise,15,28,19,20,22.3
+O0019,3/5/2026,Fasteners,Enterprise,9,12,8,20,13.57
+O0020,5/30/2026,Cleaning,Midmarket,8,28,19,20,27.19
+O0021,1/24/2026,Safety,Small Business,5,45,25,5,20.84
+O0022,4/19/2026,Fasteners,Small Business,13,12,8,15,16.92
+O0023,4/30/2026,Fasteners,Midmarket,18,12,8,0,18.61
+O0024,1/30/2026,Fasteners,Midmarket,25,12,8,10,7.23
+O0025,4/22/2026,Tools,Midmarket,1,85,53,10,24.44
+O0026,2/15/2026,Fasteners,Small Business,28,12,8,10,21.83
+O0027,5/10/2026,Fasteners,Small Business,5,12,8,10,20.25
+O0028,5/19/2026,Fasteners,Small Business,20,12,8,10,14.77
+O0029,1/29/2026,Electrical,Midmarket,8,65,44,0,9.82
+O0030,5/26/2026,Safety,Small Business,24,45,25,15,21.32
+O0031,5/17/2026,Tools,Small Business,22,85,53,15,23.94
+O0032,2/12/2026,Electrical,Enterprise,28,65,44,20,13.46
+O0033,2/24/2026,Fasteners,Enterprise,23,12,8,5,19.26
+O0034,4/13/2026,Electrical,Midmarket,29,65,44,20,14.03
+O0035,3/5/2026,Tools,Small Business,11,85,53,0,16.77
+O0036,2/28/2026,Fasteners,Small Business,1,12,8,0,19.16
+O0037,1/16/2026,Tools,Small Business,29,85,53,0,22.19
+O0038,1/19/2026,Fasteners,Small Business,9,12,8,15,9.28
+O0039,2/3/2026,Fasteners,Enterprise,16,12,8,5,20.69
+O0040,4/15/2026,Tools,Small Business,4,85,53,15,12.09
+O0041,4/16/2026,Cleaning,Enterprise,2,28,19,10,18.21
+O0042,3/28/2026,Safety,Small Business,7,45,25,5,15.73
+O0043,2/5/2026,Cleaning,Small Business,9,28,19,35,22
+O0044,1/20/2026,Cleaning,Enterprise,4,28,19,10,30.04
+O0045,5/19/2026,Safety,Small Business,30,45,25,5,8.33
+O0046,5/5/2026,Cleaning,Small Business,28,28,19,35,35.05
+O0047,2/12/2026,Cleaning,Small Business,13,28,19,30,35.53
+O0048,4/27/2026,Electrical,Midmarket,23,65,44,20,18.24
+O0049,5/5/2026,Tools,Small Business,10,85,53,5,24.37
+O0050,5/29/2026,Fasteners,Small Business,24,12,8,10,6.14
+O0051,5/30/2026,Cleaning,Enterprise,30,28,19,20,18.14
+O0052,5/11/2026,Safety,Small Business,3,45,25,20,6.36
+O0053,3/2/2026,Cleaning,Small Business,29,28,19,20,28.58
+O0054,1/11/2026,Fasteners,Small Business,14,12,8,20,16.3
+O0055,3/22/2026,Electrical,Small Business,22,65,44,10,9.77
+O0056,4/12/2026,Tools,Enterprise,21,85,53,10,14.14
+O0057,1/19/2026,Safety,Midmarket,20,45,25,20,24.92
+O0058,1/19/2026,Fasteners,Small Business,17,12,8,10,7.65
+O0059,3/31/2026,Safety,Small Business,12,45,25,10,8.15
+O0060,5/20/2026,Electrical,Enterprise,26,65,44,20,5.16
+O0061,5/22/2026,Electrical,Enterprise,4,65,44,5,10.29
+O0062,1/28/2026,Fasteners,Small Business,9,12,8,10,17.1
+O0063,3/29/2026,Tools,Enterprise,21,85,53,10,15.11
+O0064,3/6/2026,Safety,Small Business,21,45,25,15,21.59
+O0065,1/12/2026,Safety,Midmarket,25,45,25,5,17.74
+O0066,3/9/2026,Tools,Enterprise,15,85,53,20,19.11
+O0067,5/24/2026,Safety,Small Business,3,45,25,5,15.91
+O0068,4/5/2026,Fasteners,Enterprise,5,12,8,15,7.55
+O0069,3/20/2026,Electrical,Small Business,29,65,44,10,9.2
+O0070,3/5/2026,Safety,Midmarket,25,45,25,20,22.68
+O0071,4/15/2026,Fasteners,Enterprise,5,12,8,5,22.29
+O0072,2/15/2026,Cleaning,Small Business,6,28,19,30,32.65
+O0073,4/16/2026,Tools,Midmarket,6,85,53,0,12.65
+O0074,1/10/2026,Cleaning,Small Business,7,28,19,35,23.99
+O0075,2/28/2026,Tools,Small Business,22,85,53,5,12.97
+O0076,3/13/2026,Safety,Midmarket,12,45,25,20,12.99
+O0077,5/18/2026,Electrical,Small Business,4,65,44,10,8.57
+O0078,3/9/2026,Safety,Small Business,20,45,25,15,11.91
+O0079,3/22/2026,Cleaning,Enterprise,17,28,19,10,24.7
+O0080,5/28/2026,Tools,Midmarket,2,85,53,15,5.03
+O0081,5/18/2026,Tools,Midmarket,14,85,53,0,23.98
+O0082,3/26/2026,Fasteners,Midmarket,22,12,8,0,19.4
+O0083,3/18/2026,Fasteners,Midmarket,22,12,8,15,11.52
+O0084,6/28/2026,Electrical,Enterprise,5,65,44,5,13.41
+O0085,4/8/2026,Tools,Enterprise,19,85,53,10,13.12
+O0086,1/1/2026,Electrical,Midmarket,7,65,44,15,20.72
+O0087,6/5/2026,Electrical,Midmarket,15,65,44,15,18.51
+O0088,5/11/2026,Cleaning,Enterprise,6,28,19,10,22.68
+O0089,6/19/2026,Fasteners,Midmarket,3,12,8,5,18.46
+O0090,2/27/2026,Tools,Small Business,1,85,53,0,9.9
+O0091,5/2/2026,Fasteners,Small Business,15,12,8,15,22.72
+O0092,5/28/2026,Tools,Enterprise,23,85,53,15,14.89
+O0093,3/4/2026,Tools,Enterprise,23,85,53,0,22.85
+O0094,1/28/2026,Cleaning,Small Business,6,28,19,35,18
+O0095,3/5/2026,Safety,Midmarket,5,45,25,15,18.35
+O0096,5/24/2026,Fasteners,Midmarket,25,12,8,15,17.25
+O0097,5/10/2026,Cleaning,Enterprise,15,28,19,20,31.87
+O0098,5/2/2026,Cleaning,Midmarket,25,28,19,20,33.8
+O0099,3/12/2026,Fasteners,Midmarket,21,12,8,5,10.49
+O0100,1/20/2026,Electrical,Small Business,9,65,44,10,11.39
+O0101,5/19/2026,Safety,Small Business,5,45,25,5,12.66
+O0102,2/9/2026,Tools,Small Business,14,85,53,15,11.62
+O0103,4/30/2026,Cleaning,Small Business,7,28,19,35,24.79
+O0104,5/30/2026,Safety,Enterprise,13,45,25,15,5.12
+O0105,4/1/2026,Electrical,Midmarket,28,65,44,15,15.76
+O0106,5/20/2026,Fasteners,Small Business,16,12,8,5,10.46
+O0107,5/5/2026,Safety,Midmarket,11,45,25,15,19.48
+O0108,4/30/2026,Tools,Enterprise,18,85,53,0,23.14
+O0109,6/1/2026,Fasteners,Enterprise,1,12,8,0,17.85
+O0110,2/4/2026,Cleaning,Small Business,2,28,19,30,24.58
+O0111,2/24/2026,Cleaning,Midmarket,11,28,19,35,22.57
+O0112,4/18/2026,Electrical,Small Business,16,65,44,0,19.98
+O0113,1/14/2026,Electrical,Small Business,21,65,44,0,20.62
+O0114,6/16/2026,Safety,Small Business,8,45,25,5,21.78
+O0115,6/9/2026,Tools,Small Business,5,85,53,15,18.39
+O0116,5/25/2026,Tools,Midmarket,23,85,53,10,20.34
+O0117,2/12/2026,Fasteners,Enterprise,24,12,8,0,20.56
+O0118,2/11/2026,Electrical,Small Business,19,65,44,0,23.58
+O0119,5/28/2026,Cleaning,Midmarket,23,28,19,20,18.52
+O0120,6/26/2026,Tools,Small Business,23,85,53,10,22.01
+O0121,6/3/2026,Safety,Enterprise,26,45,25,0,11.94
+O0122,4/20/2026,Electrical,Small Business,17,65,44,10,5.25
+O0123,4/18/2026,Cleaning,Small Business,14,28,19,30,29.71
+O0124,4/28/2026,Tools,Midmarket,6,85,53,20,24.31
+O0125,3/11/2026,Fasteners,Enterprise,25,12,8,15,14.3
+O0126,6/1/2026,Electrical,Midmarket,28,65,44,5,21.61
+O0127,1/23/2026,Electrical,Midmarket,8,65,44,15,16.4
+O0128,6/21/2026,Cleaning,Midmarket,1,28,19,35,34.02
+O0129,2/16/2026,Cleaning,Small Business,12,28,19,30,23.81
+O0130,6/2/2026,Electrical,Enterprise,1,65,44,20,23.96
+O0131,1/22/2026,Tools,Enterprise,14,85,53,15,16.1
+O0132,3/3/2026,Cleaning,Enterprise,23,28,19,35,25.96
+O0133,1/5/2026,Safety,Midmarket,8,45,25,15,18.84
+O0134,3/20/2026,Fasteners,Midmarket,16,12,8,20,15.62
+O0135,4/19/2026,Fasteners,Midmarket,12,12,8,15,10.42
+O0136,3/6/2026,Tools,Small Business,24,85,53,5,11.31
+O0137,5/18/2026,Tools,Small Business,7,85,53,15,10.53
+O0138,5/31/2026,Fasteners,Enterprise,10,12,8,0,21.65
+O0139,3/17/2026,Tools,Midmarket,6,85,53,10,5.28
+O0140,5/17/2026,Tools,Midmarket,2,85,53,0,16.07
+O0141,6/28/2026,Tools,Enterprise,28,85,53,15,7.05
+O0142,1/4/2026,Fasteners,Midmarket,16,12,8,15,13.81
+O0143,2/17/2026,Safety,Midmarket,28,45,25,15,7.28
+O0144,1/17/2026,Cleaning,Midmarket,3,28,19,10,20.03
+O0145,5/25/2026,Electrical,Small Business,8,65,44,0,16.16
+O0146,4/17/2026,Fasteners,Enterprise,26,12,8,20,9.51
+O0147,5/14/2026,Cleaning,Midmarket,30,28,19,35,22.95
+O0148,5/31/2026,Cleaning,Midmarket,19,28,19,10,29.19
+O0149,1/26/2026,Tools,Enterprise,7,85,53,10,18.21
+O0150,2/10/2026,Tools,Small Business,18,85,53,0,8.13
+O0151,4/15/2026,Cleaning,Enterprise,20,28,19,35,22.83
+O0152,3/1/2026,Electrical,Enterprise,10,65,44,15,6.42
+O0153,3/1/2026,Electrical,Enterprise,19,65,44,5,13.5
+O0154,5/20/2026,Tools,Enterprise,5,85,53,10,21.53
+O0155,1/19/2026,Safety,Small Business,26,45,25,10,16.9
+O0156,5/26/2026,Electrical,Midmarket,4,65,44,15,18.77
+O0157,6/29/2026,Cleaning,Midmarket,17,28,19,35,25.76
+O0158,6/3/2026,Safety,Midmarket,24,45,25,10,17.07
+O0159,1/7/2026,Safety,Small Business,22,45,25,20,16.74
+O0160,1/6/2026,Electrical,Enterprise,2,65,44,5,14.41
+O0161,6/16/2026,Cleaning,Midmarket,6,28,19,35,29.7
+O0162,5/6/2026,Safety,Midmarket,12,45,25,15,11.67
+O0163,6/21/2026,Safety,Small Business,11,45,25,15,18.87
+O0164,3/15/2026,Cleaning,Enterprise,2,28,19,35,18.76
+O0165,3/6/2026,Electrical,Small Business,25,65,44,15,22.3
+O0166,1/1/2026,Fasteners,Midmarket,14,12,8,0,8.75
+O0167,4/3/2026,Fasteners,Midmarket,21,12,8,15,20.2
+O0168,2/22/2026,Electrical,Enterprise,5,65,44,10,13.76
+O0169,6/28/2026,Cleaning,Small Business,1,28,19,20,31.2
+O0170,3/21/2026,Fasteners,Small Business,18,12,8,15,6.86
+O0171,1/30/2026,Cleaning,Small Business,21,28,19,20,26.97
+O0172,3/16/2026,Fasteners,Enterprise,9,12,8,15,21.69
+O0173,5/1/2026,Tools,Midmarket,18,85,53,5,12.67
+O0174,6/3/2026,Fasteners,Enterprise,29,12,8,5,22.28
+O0175,3/12/2026,Cleaning,Midmarket,30,28,19,30,33.41
+O0176,3/14/2026,Electrical,Enterprise,19,65,44,15,22.31
+O0177,4/25/2026,Fasteners,Midmarket,12,12,8,10,16.04
+O0178,5/20/2026,Cleaning,Midmarket,30,28,19,30,34.39
+O0179,6/28/2026,Tools,Enterprise,13,85,53,5,22.12
+O0180,4/16/2026,Safety,Midmarket,24,45,25,15,19.1
+O0181,4/8/2026,Cleaning,Enterprise,26,28,19,20,26.91
+O0182,1/10/2026,Tools,Enterprise,19,85,53,10,22.39
+O0183,4/23/2026,Safety,Enterprise,30,45,25,15,5.31
+O0184,2/6/2026,Cleaning,Enterprise,5,28,19,10,26.39
+O0185,3/9/2026,Electrical,Enterprise,23,65,44,15,18
+O0186,3/26/2026,Fasteners,Midmarket,11,12,8,15,22.45
+O0187,1/10/2026,Fasteners,Small Business,8,12,8,10,24.95
+O0188,1/24/2026,Cleaning,Small Business,25,28,19,10,25.87
+O0189,6/27/2026,Electrical,Small Business,2,65,44,10,20.92
+O0190,3/17/2026,Electrical,Midmarket,14,65,44,5,9.88
+O0191,4/16/2026,Fasteners,Enterprise,26,12,8,5,8.4
+O0192,1/21/2026,Fasteners,Midmarket,20,12,8,5,14.95
+O0193,5/30/2026,Tools,Small Business,15,85,53,10,14.19
+O0194,6/20/2026,Safety,Midmarket,29,45,25,10,18.55
+O0195,2/10/2026,Safety,Midmarket,12,45,25,20,10.98
+O0196,4/19/2026,Electrical,Midmarket,28,65,44,10,8.98
+O0197,4/9/2026,Cleaning,Small Business,8,28,19,35,28.44
+O0198,5/28/2026,Electrical,Enterprise,10,65,44,0,24.56
+O0199,6/18/2026,Cleaning,Midmarket,1,28,19,10,35.21
+O0200,5/8/2026,Electrical,Small Business,20,65,44,10,9.38
+O0201,2/18/2026,Fasteners,Midmarket,22,12,8,5,17.56
+O0202,6/10/2026,Safety,Midmarket,26,45,25,15,5.67
+O0203,4/4/2026,Tools,Small Business,30,85,53,10,11.53
+O0204,4/17/2026,Tools,Small Business,5,85,53,20,22.53
+O0205,4/4/2026,Fasteners,Enterprise,30,12,8,10,21.61
+O0206,3/7/2026,Cleaning,Midmarket,24,28,19,30,33.08
+O0207,4/30/2026,Safety,Small Business,25,45,25,5,22.2
+O0208,6/22/2026,Cleaning,Enterprise,12,28,19,10,32.81
+O0209,1/4/2026,Electrical,Enterprise,4,65,44,15,12.37
+O0210,6/22/2026,Electrical,Enterprise,13,65,44,10,7.17
+O0211,3/1/2026,Cleaning,Small Business,20,28,19,30,35.31
+O0212,2/26/2026,Safety,Enterprise,27,45,25,15,23.19
+O0213,3/19/2026,Cleaning,Small Business,5,28,19,10,35.93
+O0214,3/19/2026,Cleaning,Small Business,4,28,19,20,34.75
+O0215,2/4/2026,Cleaning,Midmarket,12,28,19,35,28.75
+O0216,2/9/2026,Cleaning,Enterprise,4,28,19,35,29.31
+O0217,3/13/2026,Safety,Enterprise,12,45,25,5,13.87
+O0218,3/2/2026,Electrical,Small Business,22,65,44,10,15.89
+O0219,6/15/2026,Electrical,Small Business,13,65,44,10,8.8
+O0220,2/1/2026,Cleaning,Small Business,22,28,19,20,29.83
+O0221,6/2/2026,Safety,Small Business,26,45,25,10,9.87
+O0222,2/2/2026,Fasteners,Small Business,3,12,8,20,9.14
+O0223,2/25/2026,Tools,Midmarket,25,85,53,5,20.77
+O0224,6/2/2026,Safety,Midmarket,28,45,25,5,24.75
+O0225,5/19/2026,Electrical,Small Business,4,65,44,0,7.64
+O0226,4/2/2026,Tools,Enterprise,11,85,53,0,8.48
+O0227,1/14/2026,Tools,Enterprise,14,85,53,20,7.27
+O0228,1/17/2026,Cleaning,Midmarket,25,28,19,30,27.26
+O0229,1/28/2026,Cleaning,Enterprise,8,28,19,10,31.54
+O0230,6/18/2026,Fasteners,Midmarket,15,12,8,0,6.22
+O0231,5/3/2026,Cleaning,Midmarket,22,28,19,10,26.81
+O0232,4/24/2026,Safety,Small Business,11,45,25,20,7.97
+O0233,2/2/2026,Electrical,Enterprise,21,65,44,20,15.97
+O0234,3/25/2026,Cleaning,Enterprise,17,28,19,30,26.07
+O0235,6/4/2026,Cleaning,Small Business,26,28,19,10,34.06
+O0236,6/16/2026,Fasteners,Enterprise,28,12,8,5,13.6
+O0237,2/28/2026,Cleaning,Midmarket,27,28,19,35,24.97
+O0238,1/25/2026,Electrical,Midmarket,11,65,44,10,12.49
+O0239,2/9/2026,Cleaning,Small Business,3,28,19,10,18.86
+O0240,1/25/2026,Electrical,Small Business,18,65,44,0,16.73
+O0241,5/24/2026,Fasteners,Midmarket,22,12,8,0,13.22
+O0242,6/20/2026,Cleaning,Enterprise,2,28,19,30,29.01
+O0243,4/1/2026,Safety,Enterprise,17,45,25,5,8.09
+O0244,5/4/2026,Tools,Small Business,12,85,53,20,12.35
+O0245,3/13/2026,Fasteners,Small Business,26,12,8,15,21.9
+O0246,6/9/2026,Fasteners,Enterprise,21,12,8,20,5.53
+O0247,6/18/2026,Electrical,Small Business,6,65,44,10,19.05
+O0248,3/21/2026,Electrical,Midmarket,1,65,44,5,22.4
+O0249,5/25/2026,Cleaning,Small Business,5,28,19,10,18.84
+O0250,5/16/2026,Tools,Midmarket,14,85,53,15,11.82
+O0251,4/5/2026,Electrical,Enterprise,11,65,44,20,16.92
+O0252,1/14/2026,Tools,Small Business,25,85,53,20,6
+O0253,1/21/2026,Electrical,Midmarket,22,65,44,15,14.71
+O0254,4/24/2026,Cleaning,Midmarket,7,28,19,10,23.9
+O0255,1/29/2026,Electrical,Enterprise,22,65,44,20,14.73
+O0256,6/20/2026,Electrical,Small Business,8,65,44,15,24.69
+O0257,1/15/2026,Safety,Small Business,10,45,25,5,20.35
+O0258,3/7/2026,Electrical,Midmarket,4,65,44,0,14.95
+O0259,4/21/2026,Tools,Small Business,13,85,53,20,19.07
+O0260,5/9/2026,Fasteners,Enterprise,26,12,8,10,6.44
+O0261,1/11/2026,Cleaning,Small Business,15,28,19,10,34.24
+O0262,5/28/2026,Cleaning,Enterprise,13,28,19,35,22.79
+O0263,4/14/2026,Safety,Midmarket,6,45,25,20,14.2
+O0264,6/26/2026,Electrical,Small Business,14,65,44,0,9.87
+O0265,5/31/2026,Cleaning,Enterprise,3,28,19,35,34.41
+O0266,3/28/2026,Tools,Midmarket,25,85,53,5,6.53
+O0267,6/12/2026,Safety,Enterprise,17,45,25,5,23.12
+O0268,3/31/2026,Electrical,Enterprise,27,65,44,5,9.73
+O0269,2/7/2026,Electrical,Small Business,6,65,44,20,8.06
+O0270,6/17/2026,Safety,Small Business,25,45,25,15,14.28
+O0271,5/25/2026,Fasteners,Midmarket,22,12,8,20,17.86
+O0272,6/9/2026,Electrical,Enterprise,11,65,44,5,13.8
+O0273,5/1/2026,Cleaning,Enterprise,10,28,19,30,28.83
+O0274,4/1/2026,Fasteners,Small Business,10,12,8,15,14.04
+O0275,1/15/2026,Electrical,Midmarket,3,65,44,0,17.3
+O0276,5/10/2026,Cleaning,Midmarket,19,28,19,10,25.99
+O0277,5/27/2026,Tools,Midmarket,20,85,53,15,15.03
+O0278,1/16/2026,Cleaning,Small Business,26,28,19,30,36.65
+O0279,1/22/2026,Fasteners,Enterprise,6,12,8,0,9.95
+O0280,4/23/2026,Cleaning,Enterprise,17,28,19,20,24.28
+O0281,3/14/2026,Cleaning,Midmarket,25,28,19,30,30.58
+O0282,1/14/2026,Electrical,Small Business,11,65,44,0,16.16
+O0283,4/9/2026,Electrical,Midmarket,24,65,44,20,22.47
+O0284,3/27/2026,Safety,Enterprise,22,45,25,5,23.33
+O0285,3/21/2026,Cleaning,Small Business,20,28,19,10,23.19
+O0286,4/7/2026,Electrical,Small Business,22,65,44,20,6.87
+O0287,6/21/2026,Cleaning,Enterprise,12,28,19,10,24.25
+O0288,2/16/2026,Tools,Midmarket,25,85,53,15,8.84
+O0289,2/5/2026,Tools,Small Business,10,85,53,0,15.15
+O0290,5/19/2026,Fasteners,Small Business,22,12,8,10,22.53
+O0291,6/8/2026,Tools,Enterprise,13,85,53,5,8.24
+O0292,6/27/2026,Fasteners,Small Business,24,12,8,15,5.87
+O0293,4/4/2026,Tools,Midmarket,20,85,53,10,20.05
+O0294,4/25/2026,Tools,Enterprise,8,85,53,10,24.31
+O0295,5/1/2026,Tools,Midmarket,22,85,53,20,24.69
+O0296,4/29/2026,Electrical,Midmarket,17,65,44,20,13.37
+O0297,2/11/2026,Tools,Enterprise,5,85,53,10,6.04
+O0298,5/4/2026,Electrical,Enterprise,30,65,44,0,19.23
+O0299,5/13/2026,Safety,Midmarket,3,45,25,5,10.46
+O0300,5/12/2026,Tools,Midmarket,3,85,53,5,21.33
+O0301,3/31/2026,Safety,Midmarket,2,45,25,15,15.04
+O0302,3/2/2026,Cleaning,Small Business,12,28,19,20,17.56
+O0303,1/26/2026,Electrical,Small Business,5,65,44,0,10.74
+O0304,5/1/2026,Tools,Enterprise,16,85,53,15,17.31
+O0305,1/21/2026,Safety,Midmarket,7,45,25,5,15.98
+O0306,6/5/2026,Fasteners,Midmarket,4,12,8,10,9.75
+O0307,2/1/2026,Safety,Small Business,14,45,25,20,14.14
+O0308,1/29/2026,Cleaning,Enterprise,18,28,19,10,29.64
+O0309,5/28/2026,Tools,Enterprise,5,85,53,10,13.58
+O0310,6/7/2026,Electrical,Small Business,19,65,44,15,8.75
+O0311,6/21/2026,Safety,Enterprise,12,45,25,0,24.07
+O0312,5/20/2026,Fasteners,Enterprise,18,12,8,0,12.81
+O0313,5/1/2026,Safety,Enterprise,13,45,25,10,10.07
+O0314,1/5/2026,Electrical,Small Business,12,65,44,5,19.66
+O0315,6/10/2026,Safety,Enterprise,24,45,25,10,7.67
+O0316,4/1/2026,Fasteners,Midmarket,27,12,8,5,21.61
+O0317,6/25/2026,Cleaning,Enterprise,16,28,19,20,33.23
+O0318,1/17/2026,Cleaning,Small Business,10,28,19,20,17.88
+O0319,2/21/2026,Safety,Midmarket,30,45,25,10,15.31
+O0320,5/20/2026,Cleaning,Midmarket,2,28,19,20,22.72
+O0321,1/13/2026,Electrical,Midmarket,4,65,44,10,13.74
+O0322,4/13/2026,Cleaning,Midmarket,11,28,19,20,26.92
+O0323,5/8/2026,Electrical,Enterprise,9,65,44,0,19.54
+O0324,1/21/2026,Cleaning,Enterprise,27,28,19,20,27.91
+O0325,3/24/2026,Safety,Small Business,11,45,25,10,11.13
+O0326,6/4/2026,Cleaning,Small Business,23,28,19,35,24.03
+O0327,1/11/2026,Electrical,Enterprise,14,65,44,10,17.79
+O0328,1/15/2026,Safety,Enterprise,21,45,25,15,12.27
+O0329,6/23/2026,Tools,Small Business,5,85,53,20,18.56
+O0330,4/23/2026,Safety,Small Business,3,45,25,5,20.57
+O0331,4/4/2026,Electrical,Midmarket,19,65,44,0,17.1
+O0332,6/23/2026,Cleaning,Midmarket,12,28,19,35,32.26
+O0333,5/27/2026,Tools,Enterprise,12,85,53,15,11.29
+O0334,3/13/2026,Tools,Small Business,1,85,53,5,14.98
+O0335,4/10/2026,Fasteners,Small Business,9,12,8,10,19.08
+O0336,2/24/2026,Fasteners,Midmarket,23,12,8,15,9
+O0337,2/4/2026,Safety,Midmarket,6,45,25,15,24.95
+O0338,6/24/2026,Electrical,Enterprise,12,65,44,0,16
+O0339,3/16/2026,Electrical,Small Business,23,65,44,5,20.87
+O0340,5/11/2026,Tools,Small Business,7,85,53,5,9.73
+O0341,5/7/2026,Safety,Midmarket,18,45,25,20,12.38
+O0342,5/22/2026,Tools,Enterprise,29,85,53,0,6.31
+O0343,4/12/2026,Cleaning,Enterprise,14,28,19,35,33.47
+O0344,1/19/2026,Tools,Midmarket,21,85,53,0,14
+O0345,6/24/2026,Fasteners,Midmarket,5,12,8,20,17.8
+O0346,2/16/2026,Tools,Midmarket,17,85,53,0,21.63
+O0347,5/13/2026,Tools,Midmarket,6,85,53,5,11.45
+O0348,2/27/2026,Electrical,Enterprise,29,65,44,10,21.92
+O0349,3/6/2026,Tools,Enterprise,18,85,53,10,7.5
+O0350,3/19/2026,Fasteners,Enterprise,3,12,8,20,17.82
+O0351,6/1/2026,Fasteners,Small Business,6,12,8,20,19.41
+O0352,6/4/2026,Electrical,Enterprise,2,65,44,0,6.62
+O0353,6/14/2026,Fasteners,Midmarket,21,12,8,5,20.34
+O0354,4/17/2026,Fasteners,Enterprise,1,12,8,15,22.78
+O0355,5/20/2026,Electrical,Enterprise,10,65,44,15,9.9
+O0356,6/25/2026,Cleaning,Midmarket,15,28,19,10,30.77
+O0357,2/10/2026,Cleaning,Midmarket,16,28,19,35,21.08
+O0358,6/5/2026,Tools,Midmarket,28,85,53,10,19.68
+O0359,3/30/2026,Cleaning,Small Business,25,28,19,30,27.3
+O0360,1/28/2026,Electrical,Small Business,15,65,44,0,10.35
+O0361,3/5/2026,Tools,Small Business,2,85,53,10,23.91
+O0362,6/7/2026,Cleaning,Small Business,28,28,19,20,33.27
+O0363,5/28/2026,Electrical,Small Business,25,65,44,5,14.97
+O0364,5/12/2026,Cleaning,Midmarket,29,28,19,30,26.95
+O0365,1/24/2026,Cleaning,Enterprise,15,28,19,20,21.3
+O0366,4/1/2026,Safety,Small Business,10,45,25,15,16.95
+O0367,6/17/2026,Cleaning,Midmarket,18,28,19,10,33.94
+O0368,4/21/2026,Tools,Midmarket,24,85,53,10,20.28
+O0369,4/4/2026,Safety,Midmarket,2,45,25,20,16.24
+O0370,4/3/2026,Fasteners,Midmarket,3,12,8,15,15.09
+O0371,5/21/2026,Electrical,Enterprise,22,65,44,20,7.38
+O0372,1/25/2026,Cleaning,Midmarket,26,28,19,30,28.16
+O0373,4/4/2026,Tools,Small Business,20,85,53,20,13.03
+O0374,1/11/2026,Safety,Small Business,5,45,25,10,21.08
+O0375,5/13/2026,Cleaning,Small Business,20,28,19,20,23.56
+O0376,6/6/2026,Electrical,Small Business,13,65,44,20,19.79
+O0377,3/18/2026,Fasteners,Midmarket,17,12,8,20,15.65
+O0378,5/25/2026,Electrical,Midmarket,27,65,44,0,12.37
+O0379,6/22/2026,Safety,Midmarket,19,45,25,10,20.94
+O0380,6/26/2026,Safety,Enterprise,16,45,25,10,24.34
+O0381,5/29/2026,Fasteners,Small Business,24,12,8,0,16.67
+O0382,2/13/2026,Fasteners,Enterprise,24,12,8,20,20.49
+O0383,4/8/2026,Tools,Enterprise,8,85,53,0,16.45
+O0384,6/29/2026,Safety,Small Business,1,45,25,15,11.27
+O0385,2/8/2026,Cleaning,Enterprise,7,28,19,35,27.04
+O0386,6/6/2026,Cleaning,Enterprise,24,28,19,10,31.12
+O0387,5/13/2026,Tools,Enterprise,11,85,53,15,15.51
+O0388,3/22/2026,Tools,Midmarket,30,85,53,20,11.85
+O0389,4/1/2026,Electrical,Enterprise,16,65,44,5,24.15
+O0390,3/13/2026,Fasteners,Midmarket,8,12,8,10,20.42
+O0391,6/30/2026,Tools,Enterprise,23,85,53,15,11.34
+O0392,3/31/2026,Fasteners,Enterprise,9,12,8,10,7.44
+O0393,6/23/2026,Fasteners,Midmarket,29,12,8,15,21.37
+O0394,2/7/2026,Electrical,Small Business,10,65,44,0,11.93
+O0395,4/24/2026,Electrical,Enterprise,16,65,44,5,9.04
+O0396,5/18/2026,Electrical,Enterprise,23,65,44,10,7.75
+O0397,6/7/2026,Fasteners,Small Business,8,12,8,0,18.4
+O0398,5/16/2026,Tools,Enterprise,8,85,53,0,7
+O0399,3/26/2026,Cleaning,Small Business,22,28,19,20,17.1
+O0400,5/21/2026,Tools,Midmarket,21,85,53,15,14.55
+O0401,2/21/2026,Electrical,Midmarket,10,65,44,0,23.16
+O0402,1/23/2026,Fasteners,Small Business,18,12,8,0,23.26
+O0403,2/14/2026,Cleaning,Small Business,30,28,19,10,36.94
+O0404,4/12/2026,Cleaning,Small Business,30,28,19,30,34.53
+O0405,1/3/2026,Electrical,Enterprise,20,65,44,0,23.57
+O0406,3/27/2026,Electrical,Midmarket,21,65,44,20,15.49
+O0407,2/4/2026,Fasteners,Midmarket,9,12,8,5,21.18
+O0408,3/26/2026,Tools,Enterprise,15,85,53,10,19.37
+O0409,1/4/2026,Electrical,Midmarket,19,65,44,5,8.51
+O0410,6/13/2026,Cleaning,Midmarket,17,28,19,30,18.73
+O0411,6/21/2026,Safety,Small Business,5,45,25,15,11.47
+O0412,3/5/2026,Safety,Midmarket,13,45,25,5,13.93
+O0413,3/10/2026,Electrical,Midmarket,19,65,44,20,5.23
+O0414,6/17/2026,Electrical,Enterprise,8,65,44,0,18.36
+O0415,4/30/2026,Electrical,Small Business,13,65,44,20,23.46
+O0416,6/30/2026,Electrical,Enterprise,4,65,44,10,12.35
+O0417,2/26/2026,Tools,Small Business,16,85,53,5,14.1
+O0418,6/5/2026,Electrical,Midmarket,23,65,44,20,23.26
+O0419,5/18/2026,Tools,Small Business,22,85,53,20,22.46
+O0420,1/21/2026,Fasteners,Midmarket,17,12,8,10,6.56
+O0421,5/25/2026,Safety,Small Business,27,45,25,20,23.06
+O0422,2/21/2026,Fasteners,Enterprise,5,12,8,5,11.56
+O0423,5/14/2026,Cleaning,Small Business,22,28,19,20,31.34
+O0424,5/6/2026,Safety,Enterprise,15,45,25,0,14.07
+O0425,5/12/2026,Cleaning,Midmarket,19,28,19,10,28.18
+O0426,6/22/2026,Electrical,Enterprise,1,65,44,15,10.09
+O0427,1/1/2026,Tools,Enterprise,3,85,53,0,13.47
+O0428,6/29/2026,Safety,Enterprise,2,45,25,0,24.72
+O0429,5/1/2026,Safety,Midmarket,14,45,25,5,20.38
+O0430,6/14/2026,Cleaning,Midmarket,29,28,19,35,25.97
+O0431,4/7/2026,Cleaning,Small Business,22,28,19,20,30.07
+O0432,3/31/2026,Safety,Small Business,18,45,25,15,15.58
+O0433,2/27/2026,Safety,Small Business,10,45,25,15,18.47
+O0434,5/20/2026,Cleaning,Enterprise,13,28,19,20,21.95
+O0435,3/30/2026,Tools,Midmarket,7,85,53,0,5.64
+O0436,6/19/2026,Cleaning,Enterprise,25,28,19,10,21.81
+O0437,1/18/2026,Safety,Enterprise,2,45,25,15,16.96
+O0438,6/30/2026,Safety,Small Business,24,45,25,0,13.05
+O0439,3/1/2026,Fasteners,Small Business,25,12,8,0,7.8
+O0440,3/16/2026,Tools,Enterprise,19,85,53,10,16.55
+O0441,6/22/2026,Electrical,Small Business,10,65,44,5,24.71
+O0442,5/14/2026,Tools,Midmarket,10,85,53,10,6.22
+O0443,6/1/2026,Tools,Enterprise,22,85,53,15,16.12
+O0444,1/13/2026,Electrical,Enterprise,22,65,44,15,20.72
+O0445,3/23/2026,Cleaning,Midmarket,5,28,19,30,24.53
+O0446,5/18/2026,Cleaning,Small Business,28,28,19,20,23.01
+O0447,2/6/2026,Cleaning,Small Business,18,28,19,35,36.36
+O0448,5/23/2026,Fasteners,Small Business,13,12,8,5,10.1
+O0449,3/26/2026,Safety,Midmarket,28,45,25,10,6.85
+O0450,2/18/2026,Safety,Midmarket,13,45,25,20,17.06
+O0451,1/19/2026,Tools,Enterprise,24,85,53,20,9.34
+O0452,2/23/2026,Electrical,Midmarket,30,65,44,0,9.24
+O0453,2/18/2026,Safety,Enterprise,25,45,25,15,23.29
+O0454,6/28/2026,Fasteners,Enterprise,7,12,8,15,23.3
+O0455,5/22/2026,Electrical,Midmarket,13,65,44,15,15.67
+O0456,4/2/2026,Electrical,Midmarket,12,65,44,20,22.66
+O0457,4/30/2026,Safety,Enterprise,16,45,25,10,23.29
+O0458,4/5/2026,Electrical,Midmarket,2,65,44,20,22.28
+O0459,2/7/2026,Safety,Midmarket,18,45,25,20,16.58
+O0460,4/17/2026,Electrical,Small Business,7,65,44,10,9.6
+O0461,5/26/2026,Tools,Midmarket,18,85,53,10,10.15
+O0462,5/6/2026,Cleaning,Midmarket,6,28,19,30,20.39
+O0463,5/20/2026,Cleaning,Small Business,30,28,19,10,27.48
+O0464,1/20/2026,Safety,Small Business,14,45,25,5,21.85
+O0465,3/1/2026,Safety,Enterprise,5,45,25,0,9.37
+O0466,4/27/2026,Electrical,Small Business,20,65,44,20,23.26
+O0467,6/18/2026,Cleaning,Small Business,1,28,19,35,17.24
+O0468,5/16/2026,Electrical,Enterprise,10,65,44,0,15.04
+O0469,6/28/2026,Cleaning,Small Business,4,28,19,10,27.49
+O0470,3/3/2026,Tools,Enterprise,17,85,53,10,21.3
+O0471,3/10/2026,Cleaning,Small Business,12,28,19,35,26.18
+O0472,3/4/2026,Tools,Midmarket,22,85,53,0,18.07
+O0473,6/16/2026,Safety,Small Business,13,45,25,15,12.54
+O0474,5/2/2026,Safety,Enterprise,1,45,25,5,6.65
+O0475,4/22/2026,Electrical,Enterprise,28,65,44,0,22.9
+O0476,1/11/2026,Tools,Small Business,29,85,53,20,14.51
+O0477,1/12/2026,Safety,Enterprise,30,45,25,10,22.99
+O0478,5/25/2026,Safety,Small Business,30,45,25,10,5.31
+O0479,2/23/2026,Fasteners,Small Business,25,12,8,15,23.58
+O0480,3/18/2026,Tools,Enterprise,8,85,53,20,21.69
+O0481,4/10/2026,Fasteners,Midmarket,13,12,8,5,20.81
+O0482,6/26/2026,Safety,Enterprise,24,45,25,10,6.07
+O0483,4/22/2026,Tools,Small Business,11,85,53,20,20.38
+O0484,6/2/2026,Cleaning,Midmarket,1,28,19,30,32.67
+O0485,4/26/2026,Cleaning,Small Business,12,28,19,35,25.64
+O0486,6/24/2026,Fasteners,Enterprise,13,12,8,0,20.44
+O0487,3/17/2026,Tools,Enterprise,3,85,53,0,10.36
+O0488,4/8/2026,Tools,Enterprise,13,85,53,10,12.21
+O0489,1/24/2026,Safety,Midmarket,15,45,25,10,20.23
+O0490,1/27/2026,Tools,Small Business,6,85,53,15,13.98
+O0491,5/23/2026,Fasteners,Midmarket,4,12,8,0,6.79
+O0492,5/22/2026,Safety,Enterprise,20,45,25,10,22.27
+O0493,1/4/2026,Electrical,Midmarket,13,65,44,0,19.5
+O0494,5/24/2026,Tools,Enterprise,17,85,53,5,18.71
+O0495,2/13/2026,Tools,Midmarket,10,85,53,10,14.86
+O0496,1/17/2026,Tools,Midmarket,9,85,53,15,11
+O0497,1/20/2026,Electrical,Midmarket,8,65,44,15,16.88
+O0498,2/20/2026,Cleaning,Small Business,5,28,19,30,17.14
+O0499,4/12/2026,Electrical,Enterprise,13,65,44,10,13.8
+O0500,4/21/2026,Fasteners,Small Business,10,12,8,10,17.06
+O0501,6/27/2026,Tools,Midmarket,11,85,53,5,24.29
+O0502,3/23/2026,Electrical,Enterprise,23,65,44,15,24.36
+O0503,3/4/2026,Electrical,Midmarket,9,65,44,15,12.3
+O0504,5/25/2026,Tools,Enterprise,18,85,53,5,18.63
+O0505,5/21/2026,Safety,Enterprise,15,45,25,5,13.77
+O0506,3/16/2026,Safety,Midmarket,22,45,25,15,7.78
+O0507,3/19/2026,Tools,Midmarket,22,85,53,5,19.3
+O0508,4/7/2026,Safety,Midmarket,20,45,25,15,16.64
+O0509,5/17/2026,Fasteners,Enterprise,14,12,8,20,5.74
+O0510,4/3/2026,Fasteners,Enterprise,21,12,8,0,7.19
+O0511,3/5/2026,Electrical,Small Business,21,65,44,20,5.89
+O0512,6/15/2026,Cleaning,Midmarket,26,28,19,35,19.12
+O0513,1/26/2026,Electrical,Small Business,17,65,44,20,16.16
+O0514,6/26/2026,Fasteners,Small Business,15,12,8,10,12.82
+O0515,6/23/2026,Fasteners,Enterprise,17,12,8,5,11.9
+O0516,1/7/2026,Cleaning,Small Business,10,28,19,35,35.41
+O0517,1/22/2026,Safety,Enterprise,5,45,25,10,11.24
+O0518,4/27/2026,Tools,Enterprise,16,85,53,10,14.52
+O0519,4/23/2026,Cleaning,Midmarket,3,28,19,30,17.89
+O0520,1/30/2026,Safety,Midmarket,21,45,25,0,18.54
+O0521,2/12/2026,Tools,Enterprise,6,85,53,20,8.2
+O0522,5/24/2026,Cleaning,Midmarket,8,28,19,35,29.6
+O0523,2/17/2026,Cleaning,Midmarket,1,28,19,20,25.99
+O0524,4/20/2026,Cleaning,Small Business,23,28,19,20,21.12
+O0525,6/30/2026,Safety,Enterprise,4,45,25,20,8.74
+O0526,3/25/2026,Tools,Midmarket,4,85,53,10,18.41
+O0527,5/6/2026,Fasteners,Enterprise,11,12,8,20,12.77
+O0528,4/11/2026,Fasteners,Small Business,12,12,8,10,21.91
+O0529,6/8/2026,Tools,Enterprise,23,85,53,10,23.37
+O0530,6/1/2026,Safety,Enterprise,5,45,25,10,7.36
+O0531,3/20/2026,Safety,Small Business,12,45,25,5,15.22
+O0532,4/18/2026,Fasteners,Small Business,19,12,8,15,13.46
+O0533,5/5/2026,Fasteners,Enterprise,30,12,8,5,16.1
+O0534,5/6/2026,Electrical,Small Business,6,65,44,10,21.84
+O0535,6/8/2026,Safety,Midmarket,1,45,25,15,7.73
+O0536,4/9/2026,Fasteners,Enterprise,21,12,8,15,13.18
+O0537,5/6/2026,Cleaning,Enterprise,27,28,19,35,26.77
+O0538,1/22/2026,Fasteners,Small Business,26,12,8,5,10.84
+O0539,3/12/2026,Tools,Enterprise,10,85,53,5,20.61
+O0540,5/25/2026,Cleaning,Enterprise,17,28,19,10,28.45
+O0541,3/10/2026,Fasteners,Midmarket,18,12,8,0,20.2
+O0542,4/23/2026,Fasteners,Small Business,14,12,8,0,19.72
+O0543,6/17/2026,Tools,Midmarket,28,85,53,0,13.99
+O0544,3/31/2026,Safety,Midmarket,28,45,25,0,20.51
+O0545,3/2/2026,Tools,Enterprise,19,85,53,10,22.22
+O0546,6/6/2026,Cleaning,Small Business,20,28,19,20,32.7
+O0547,2/22/2026,Safety,Enterprise,12,45,25,20,10.62
+O0548,5/18/2026,Tools,Midmarket,23,85,53,10,10.79
+O0549,3/10/2026,Fasteners,Enterprise,27,12,8,0,7.71
+O0550,4/16/2026,Safety,Midmarket,28,45,25,5,19.03
+O0551,2/3/2026,Tools,Small Business,23,85,53,10,21.57
+O0552,6/23/2026,Cleaning,Midmarket,5,28,19,30,29.56
+O0553,4/7/2026,Cleaning,Small Business,21,28,19,10,25.06
+O0554,3/13/2026,Electrical,Midmarket,16,65,44,10,16.64
+O0555,1/24/2026,Cleaning,Enterprise,22,28,19,30,34
+O0556,5/17/2026,Cleaning,Small Business,14,28,19,20,26.89
+O0557,3/24/2026,Electrical,Midmarket,18,65,44,20,7.61
+O0558,5/5/2026,Electrical,Enterprise,25,65,44,0,5.92
+O0559,6/10/2026,Cleaning,Small Business,4,28,19,20,25.83
+O0560,1/1/2026,Cleaning,Small Business,23,28,19,20,34.64
+O0561,3/19/2026,Tools,Midmarket,3,85,53,10,10.01
+O0562,4/6/2026,Tools,Small Business,13,85,53,10,19.52
+O0563,3/1/2026,Cleaning,Enterprise,3,28,19,10,17.02
+O0564,5/3/2026,Safety,Small Business,19,45,25,5,15.39
+O0565,4/24/2026,Safety,Small Business,23,45,25,10,21.34
+O0566,4/19/2026,Tools,Midmarket,3,85,53,5,12.66
+O0567,1/27/2026,Safety,Midmarket,12,45,25,10,7.74
+O0568,2/4/2026,Tools,Small Business,17,85,53,20,5.17
+O0569,6/16/2026,Tools,Midmarket,12,85,53,5,17.56
+O0570,2/8/2026,Cleaning,Enterprise,22,28,19,35,34.2
+O0571,1/23/2026,Safety,Small Business,25,45,25,0,16.79
+O0572,4/9/2026,Electrical,Midmarket,11,65,44,5,9.96
+O0573,6/15/2026,Safety,Small Business,18,45,25,20,17
+O0574,6/5/2026,Electrical,Enterprise,1,65,44,10,9.11
+O0575,6/5/2026,Fasteners,Small Business,24,12,8,15,10.91
+O0576,1/14/2026,Tools,Midmarket,13,85,53,0,9.82
+O0577,6/13/2026,Fasteners,Small Business,17,12,8,0,24.74
+O0578,3/23/2026,Tools,Midmarket,28,85,53,20,13.42
+O0579,5/20/2026,Tools,Midmarket,25,85,53,0,5.33
+O0580,1/18/2026,Safety,Midmarket,7,45,25,0,23.45
+O0581,4/12/2026,Fasteners,Midmarket,21,12,8,20,20.34
+O0582,4/19/2026,Cleaning,Small Business,21,28,19,20,22.55
+O0583,3/21/2026,Safety,Enterprise,30,45,25,5,24.49
+O0584,2/9/2026,Fasteners,Midmarket,13,12,8,20,17.69
+O0585,6/16/2026,Safety,Midmarket,23,45,25,15,19.6
+O0586,3/3/2026,Safety,Small Business,3,45,25,15,7.32
+O0587,6/6/2026,Fasteners,Small Business,10,12,8,5,7.39
+O0588,2/5/2026,Safety,Small Business,16,45,25,10,15.46
+O0589,3/8/2026,Tools,Midmarket,5,85,53,10,19.66
+O0590,1/31/2026,Safety,Midmarket,26,45,25,15,10.44
+O0591,1/17/2026,Electrical,Enterprise,19,65,44,0,14.92
+O0592,5/11/2026,Electrical,Small Business,16,65,44,20,8.34
+O0593,2/10/2026,Electrical,Small Business,29,65,44,20,18.48
+O0594,1/30/2026,Tools,Enterprise,17,85,53,0,5.88
+O0595,1/4/2026,Tools,Small Business,16,85,53,10,12.66
+O0596,2/8/2026,Tools,Small Business,18,85,53,15,9.49
+O0597,3/5/2026,Cleaning,Enterprise,11,28,19,30,33.52
+O0598,5/27/2026,Electrical,Small Business,17,65,44,0,8.59
+O0599,5/13/2026,Safety,Midmarket,3,45,25,15,22.32
+O0600,3/21/2026,Electrical,Small Business,18,65,44,15,5.16
